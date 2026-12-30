@@ -1,6 +1,6 @@
 # A Prescription for Independence
 
-A demo website about the Lititz Pharmacopoeia of 1778. AI-made demo, not a contest entry.
+A website about the Lititz Pharmacopoeia of 1778.
 
 Live page: https://hellomate2.github.io/a-prescription-for-independence/
 
